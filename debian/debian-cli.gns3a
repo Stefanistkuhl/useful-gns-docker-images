@@ -1,0 +1,21 @@
+{
+    "appliance_id": "bc4db9b3-3143-415c-b2e4-cb8a2ec9be34",
+    "name": "Debian Linux",
+    "category": "guest",
+    "description": "Debian is a free operating system for your computer. It's supported by a community of volunteers and backed by commercial support options.",
+    "vendor_name": "Debian Project",
+    "vendor_url": "https://www.debian.org",
+    "vendor_logo_url": "https://raw.githubusercontent.com/GNS3/gns3-registry/master/vendor-logos/Debian.png",
+    "documentation_url": "https://www.debian.org/doc",
+    "product_name": "Debian Linux",
+    "registry_version": 4,
+    "status": "stable",
+    "maintainer": "Stefan Fürst",
+    "maintainer_email": "220169@studierende.htl-donaustadt.at",
+    "symbol": "linux_guest.svg",
+    "docker": {
+        "adapters": 2,
+        "image": "raketenkult/gns3debian:latest",
+        "console_type": "telnet"
+    }
+}

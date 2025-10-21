@@ -1,0 +1,21 @@
+{
+    "appliance_id": "d0894b5f-d6ac-428a-860f-f2b9cfd353bc",
+    "name": "Alpine Linux",
+    "category": "guest",
+    "description": "Alpine Linux is a security-oriented, lightweight Linux distribution based on musl libc and busybox.",
+    "vendor_name": "Alpine Linux Development Team",
+    "vendor_url": "http://alpinelinux.org",
+    "vendor_logo_url": "https://raw.githubusercontent.com/GNS3/gns3-registry/master/vendor-logos/Alpine Linux.png",
+    "documentation_url": "http://wiki.alpinelinux.org",
+    "product_name": "Alpine Linux",
+    "registry_version": 4,
+    "status": "stable",
+    "maintainer": "Stefan Fürst",
+    "maintainer_email": "220169@studierende.htl-donaustadt.at",
+    "symbol": "linux_guest.svg",
+    "docker": {
+        "adapters": 1,
+        "image": "raketenkult/gns3alpine",
+        "console_type": "telnet"
+    }
+}
