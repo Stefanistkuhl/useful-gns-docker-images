@@ -32,6 +32,11 @@ RUN echo "https://dl-cdn.alpinelinux.org/alpine/v3.22/community" >> /etc/apk/rep
 	dnsmasq \
 	keepalived
 
+RUN echo "https://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/repositories && \
+	apk add --no-cache \
+	hping3
+
 COPY config.fish /root/.config/fish/config.fish
+COPY starship.toml /root/.config/starship.toml
 
 CMD ["fish"]

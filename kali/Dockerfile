@@ -7,7 +7,6 @@ RUN apt-get update && apt-get install -y \
 	fish \
 	curl \
 	wget \
-	starship \
 	vim \
 	neovim \
 	nano \
@@ -24,8 +23,11 @@ RUN apt-get update && apt-get install -y \
 	socat \
 	mtools \
 	host \
-	udhcpc
+	udhcpc \
+	hping3
 
 COPY config.fish /root/.config/fish/config.fish
+COPY starship.toml /root/.config/starship.toml
+RUN curl -sS https://starship.rs/install.sh | sh -s -- --yes
 
 CMD ["fish"]

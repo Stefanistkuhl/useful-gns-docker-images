@@ -1,0 +1,9 @@
+:443 {
+    root * /var/www/html
+    file_server
+    tls /etc/ssl/certs/selfsigned.crt /etc/ssl/certs/selfsigned.key
+}
+:80 {
+    root * /var/www/html
+    file_server
+}
