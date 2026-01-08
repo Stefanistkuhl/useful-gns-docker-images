@@ -23,7 +23,7 @@ RUN apt-get update && apt-get install -y \
 	socat \
 	mtools \
 	host \
-	udhcpc \
+	isc-dhcp-client \
 	hping3
 
 COPY config.fish /root/.config/fish/config.fish

@@ -32,6 +32,7 @@ RUN apt-get update && apt-get install -y \
     nginx \
     dnsmasq \
     udhcpc \
+    isc-dhcp-client \
     keepalived \
     hping3 \
     && apt-get clean \
