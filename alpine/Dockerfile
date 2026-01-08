@@ -36,7 +36,7 @@ RUN echo "https://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/reposi
 	apk add --no-cache \
 	hping3
 
-COPY config.fish /root/.config/fish/config.fish
-COPY starship.toml /root/.config/starship.toml
+COPY ../shared/config.fish /root/.config/fish/config.fish
+COPY ../shared/starship.toml /root/.config/starship.toml
 
 CMD ["fish"]

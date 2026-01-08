@@ -26,8 +26,8 @@ RUN apt-get update && apt-get install -y \
 	isc-dhcp-client \
 	hping3
 
-COPY config.fish /root/.config/fish/config.fish
-COPY starship.toml /root/.config/starship.toml
+COPY ../shared/config.fish /root/.config/fish/config.fish
+COPY ../shared/starship.toml /root/.config/starship.toml
 RUN curl -sS https://starship.rs/install.sh | sh -s -- --yes
 
 CMD ["fish"]
